@@ -44,11 +44,11 @@
 ---
 
 #  Descrição
-
+<!--
 <p align="center">
   <img width="800" height="400" src="https://github.com/user-attachments/assets/7ee1e891-317b-4e71-8dfb-e9cc3249598b" alt="Messier Data & Creative">
 </p>
-
+-->
 O **Messier Data & Creative** é um aplicativo desktop desenvolvido em **C# com Windows Forms**, criado com o objetivo de realizar o gerenciamento de assinaturas de jogos educacionais destinados a instituições de ensino fundamental e médio.
 
 O sistema permite organizar e controlar assinaturas de maneira prática e eficiente, auxiliando no gerenciamento de acessos, planos e utilização da plataforma. O projeto foi desenvolvido como parte do **Projeto Interdisciplinar (PI)** da FECAP, aplicando conceitos de desenvolvimento de software, programação desktop e organização de sistemas computacionais.
